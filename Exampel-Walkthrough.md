@@ -98,7 +98,7 @@ it into all possible "pseudoproteins".
 Select the genome FASTA file
 (`b_japonicum_usda_110-refseq_sequence-genome.fasta`), keep
 "Genome Name" set to Chr and select the just created GFF
-file to `./GFFs/b_japonicum_usda_110-refseq_sequence_with_cowpea_and_cRAP.gff`.
+file (`./GFFs/b_japonicum_usda_110-refseq_sequence_with_cowpea_and_cRAP.gff`).
 As Output base we select `./GFFs/b_japonicum_usda_110-pseudoproteins`,
 without any file extension. This will create the files
 `./GFFs/b_japonicum_usda_110-pseudoproteins_frame[0-5].gff` and
