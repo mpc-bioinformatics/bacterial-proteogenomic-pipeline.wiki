@@ -80,7 +80,7 @@ As GFF and FASTA output you may use
 and `./proteinDBs/b_japonicum_usda_110-refseq_sequence_with_cowpea.fasta`.
 
 Now, select as target the just created FASTA and GFF file
-and Select as target the cRAP FASTA file. For the accession
+and as reference the cRAP FASTA file. For the accession
 and description regexes use `^>[sptr]{2}\|(\S+)\|.*`, there
 is no alternative gene, so you may keep the regex empty
 again.
